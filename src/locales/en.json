@@ -1,0 +1,393 @@
+{
+   "back_to_products": "Back to Products",
+   "add_to_cart": "Add to Cart",
+   "added_to_cart": "Added to Cart!",
+   "view_cart": "View Cart",
+   "quantity": "Quantity",
+   "total": "Total",
+   "subtotal": "Subtotal",
+   "shipping": "Shipping",
+   "free_shipping": "Free Shipping",
+   "order_summary": "Order Summary",
+   "continue_shopping": "Continue Shopping",
+   "empty_cart": "Your cart is empty",
+   "remove": "Remove",
+   "update_quantity": "Update Quantity",
+   "proceed_to_checkout": "Proceed to Checkout",
+   "customer_favorites": "Customer Favorites",
+   "best_sellers": "Best Sellers",
+   "most_loved_products": "Our most loved products — flying off the shelves!",
+   "view_all_products": "View All Products",
+   "loading": "Loading...",
+   "no_products_found": "No products found",
+   "something_went_wrong": "Something went wrong. Please try again.",
+   "our_products": "Our Products",
+   "discover_natural_beauty": "Discover Natural Beauty",
+   "explore_premium_collection": "Explore our collection of premium, natural beauty products crafted with care",
+   "showing_products": "Showing {{count}} products",
+   "all_products": "All Products",
+   "face_care": "Face Care",
+   "body_care": "Body Care",
+   "hair_care": "Hair Care",
+   "new_arrival": "New Arrival",
+   "out_of_stock": "Out of Stock",
+   "in_stock": "In Stock",
+   "description": "Description",
+   "how_to_use": "How to Use",
+   "benefits": "Benefits",
+   "ingredients": "Ingredients",
+   "reviews": "reviews",
+   "share_product": "Share this product",
+   "related_products": "You May Also Like",
+   "free_shipping_on_orders_over": "Free shipping on orders over $50",
+   "shipping_address": "Shipping Address",
+   "email_address": "Email Address",
+   "phone_number": "Phone Number",
+   "first_name": "First Name",
+   "last_name": "Last Name",
+   "street_address": "Street Address",
+   "apartment_suite": "Apartment, Suite, Floor (optional)",
+   "city": "City",
+   "postal_code": "Postal Code (optional)",
+   "order_notes": "Order Notes (optional)",
+   "continue_to_payment": "Continue to Payment",
+   "payment_method": "Payment Method",
+   "cash_on_delivery": "Cash on Delivery",
+   "confirm_cash_on_delivery": "Confirm Cash on Delivery",
+   "pay_with_click": "Pay with Click",
+   "back": "Back",
+   "processing_order": "Processing Order...",
+   "order_placed_successfully": "Order Placed Successfully!",
+   "order_number": "Order Number",
+   "payment": "Payment Method",
+   "total_amount": "Total Amount",
+   "thank_you": "Thank You!",
+   "order_failed": "Order Failed",
+   "required_field": "This field is required",
+   "invalid_email": "Please enter a valid email",
+   "your_cart": "Your Cart",
+   "empty_cart_message": "Your cart is currently empty",
+   "start_shopping": "Start Shopping",
+   "cart_totals": "Cart Totals",
+   "remove_from_cart": "Remove from cart",
+   "item_removed": "Item removed from cart",
+   "cart_updated": "Cart updated successfully",
+   "bestseller": "BESTSELLER",
+   "explore_collections": "Explore Our Collections",
+   "product_categories": "Product Categories",
+   "categories_description": "Discover our curated selection of natural beauty essentials, each crafted with care to enhance your natural radiance.",
+   "products": "Products",
+   "view_collection": "View Prodeucts",
+   "body": "Luxurious creams and lotions for silky smooth skin",
+   "face": "Premium skincare solutions for radiant and healthy face",
+   "hair": "Natural oils and treatments for strong, shiny hair",
+   "serum": "Powerful serums for targeted skin concerns",
+   "oils": "Pure, nourishing oils for ultimate hydration",
+   "face_care_collection": "Face Care Collection",
+   "category_description": "Discover our premium selection of face care products designed to enhance your natural beauty",
+   "showing": "Showing {{count}} products",
+   "sort_by": "Sort by:",
+   "featured": "Featured",
+   "price_low_to_high": "Price: Low to High",
+   "price_high_to_low": "Price: High to Low",
+   "newest": "Newest",
+   "previous": "Previous",
+   "next": "Next",
+   "footer": {
+      "logoAlt": "Dr. Deema Alzoubi Natural Products Logo",
+      "description": "Elevating natural beauty with luxurious, handcrafted products made from the finest ingredients nature has to offer.",
+      "social": {
+         "instagram": "Follow us on Instagram",
+         "facebook": "Follow us on Facebook",
+         "email": "Send us an email"
+      },
+      "quickLinks": {
+         "title": "Quick Links",
+         "home": "Home",
+         "categories": "Categories",
+         "products": "Products",
+         "about": "About",
+         "contact": "Contact"
+      },
+      "contact": {
+         "title": "Contact",
+         "address": "123 Beauty Lane, Amman, Jordan",
+         "phone": "+962 7 9853 5477 ",
+         "email": "info@dr-deemaproducts.com"
+      },
+      "copyright": "© 2025 Dr. Deema Alzoubi Natural Products. All rights reserved."
+   },
+   "Home": "Home",
+   "Categories": "Categories",
+   "Products": "Products",
+   "About": "About",
+   "Contact": "Contact",
+   "about": {
+      "introduction": "Introduction",
+      "heroTitle": "Natural Beauty, Elevated",
+      "heroText": "Where luxury meets simplicity, and nature is at heart. At our essence, we're not just about crafting skincare; we're about nurturing beauty that's ethically sourced, scientifically backed, and deeply transformative.",
+      "years": "Years of Excellence",
+      "customers": "Happy Customers",
+      "founder": "Our Founder",
+      "meetDr": "Meet Dr. Deema Alzoubi",
+      "drBio1": "Dr. Deema Alzoubi holds a bachelor's degree in Doctor of Pharmacy, along with a specialized certification in natural product formulation. Her unique background allows her to create products that are not only effective but also safe and rooted in nature's wisdom.",
+      "drBio2": "She has overcome adversity in a demanding field, offering an example of resilience. Her commitment to skincare began with her personal quest to find natural solutions. Her years of clinical and research experience have given her a profound understanding.",
+      "missionTitle": "Our Mission",
+      "mission": "To empower individuals to embrace their natural beauty through sustainable, science-backed skincare that delivers real results.",
+      "philosophyTitle": "Our Philosophy",
+      "philosophy": "We believe that true beauty comes from within, so our products are designed to nourish both skin and spirit with mindful ingredients.",
+      "values": "Our Values",
+      "standFor": "What We Stand For",
+      "valuesText": "Our values guide every decision we make. From ingredient sourcing to product packaging, everything we do reflects our commitment to excellence and integrity.",
+      "value1": {
+         "title": "100% Natural",
+         "desc": "Every ingredient is sourced from nature, ensuring only the purest elements touch your skin."
+      },
+      "value2": {
+         "title": "Science-Backed",
+         "desc": "Formulated with proven botanical actives, our products blend tradition with modern science."
+      },
+      "value3": {
+         "title": "Cruelty-Free",
+         "desc": "We believe in beauty without harm. All our products are never tested on animals."
+      },
+      "value4": {
+         "title": "Premium Quality",
+         "desc": "Handcrafted in small batches to ensure the highest quality and effectiveness."
+      }
+   },
+   "cart": {
+      "title": "Shopping Cart",
+      "itemsCount_one": "{{count}} item in your cart",
+      "itemsCount_other": "{{count}} items in your cart",
+      "summary": "Order Summary",
+      "subtotal": "Subtotal",
+      "shipping": "Shipping",
+      "total": "Total",
+      "checkout": "Proceed to Checkout",
+      "continueShopping": "Continue Shopping",
+      "decrease": "Decrease quantity",
+      "increase": "Increase quantity",
+      "remove": "Remove item",
+      "empty_title": "Empty Title",
+      "empty_desc": "Empty Desc",
+      "continue_shopping": "Continue Shopping"
+   },
+   "categories": {
+      "explore": "Explore Collections",
+      "title": "Our Product Categories",
+      "description": "Discover premium natural skincare collections crafted with love and backed by science",
+      "products_one": "{{count}} Product",
+      "products_other": "{{count}} Products",
+      "viewCollection": "View Collection",
+      "body": "Luxurious creams and lotions for silky smooth skin",
+      "face": "Premium skincare solutions for radiant and healthy face",
+      "hair": "Natural oils and treatments for strong, shiny hair",
+      "serum": "Powerful serums for targeted skin concerns",
+      "oils": "Pure, nourishing oils for ultimate hydration",
+      "electronics": "Latest gadgets and electronic accessories"
+   },
+   "checkout": {
+      "title": "Checkout",
+      "steps": {
+         "shipping": "Shipping Address",
+         "payment": "Payment Method"
+      },
+      "shipping": {
+         "title": "Shipping Address"
+      },
+      "form": {
+         "email": "Email Address *",
+         "phone": "Phone Number *",
+         "firstName": "First Name *",
+         "lastName": "Last Name *",
+         "address": "Street Address *",
+         "apartment": "Apartment, Suite, Floor (optional)",
+         "city": "City *",
+         "postalCode": "Postal Code (optional)",
+         "notes": "Order Notes (optional)"
+      },
+      "buttons": {
+         "continueToPayment": "Continue to Payment",
+         "back": "Back",
+         "processing": "Processing Order...",
+         "confirmCash": "Confirm Cash on Delivery",
+         "payWithClick": "Pay with Click"
+      },
+      "payment": {
+         "title": "Payment Method",
+         "cash": "Cash on Delivery",
+         "cashDesc": "Pay when you receive your order",
+         "click": "Pay with Click",
+         "clickDesc": "Credit/Debit Card • Instant & Secure",
+         "fast": "Fast",
+         "totalAmount": "Total Amount"
+      },
+      "summary": {
+         "title": "Order Summary",
+         "subtotal": "Subtotal",
+         "shipping": "Shipping",
+         "total": "Total"
+      },
+      "errors": {
+         "required": "This field is required",
+         "invalidEmail": "Invalid email format"
+      },
+      "success": {
+         "title": "Order Placed Successfully!",
+         "orderNumber": "Order Number",
+         "payment": "Payment",
+         "total": "Total",
+         "thanks": "Thank You!"
+      },
+      "error": {
+         "title": "Order Failed",
+         "generic": "Something went wrong. Please try again."
+      }
+   },
+   "contact": {
+      "hero": {
+         "title": "Get in Touch",
+         "subtitle": "We'd love to hear from you. Send us a message and we'll respond as soon as possible."
+      },
+      "info": {
+         "title": "Contact Information",
+         "subtitle": "Reach out through any of these channels and we'll be happy to assist you.",
+         "email": {
+            "title": "Email Us"
+         },
+         "phone": {
+            "title": "Call Us",
+            "hours": "Mon-Fri: 9AM - 6PM"
+         },
+         "visit": {
+            "title": "Visit Us",
+            "line1": "123 Beauty Lane",
+            "line2": "Amman, Jordan"
+         },
+         "hours": {
+            "title": "Business Hours",
+            "weekdays": "Monday - Friday: 9AM - 6PM",
+            "saturday": "Saturday: 10AM - 4PM",
+            "sunday": "Sunday: Closed"
+         }
+      },
+      "form": {
+         "title": "Send Us a Message",
+         "subtitle": "Fill out the form below and our team will get back to you within 24 hours.",
+         "labels": {
+            "name": "Full Name",
+            "email": "Email Address",
+            "phone": "Phone Number",
+            "message": "Your Message"
+         },
+         "placeholders": {
+            "name": "Your full name",
+            "email": "your@email.com",
+            "phone": "+962 79 123 4567",
+            "message": "How can we help you today?"
+         },
+         "button": {
+            "send": "Send Message",
+            "sending": "Sending..."
+         },
+         "alerts": {
+            "missing": {
+               "title": "Missing Fields",
+               "text": "Please fill in all required fields"
+            },
+            "success": {
+               "title": "Message Sent Successfully!",
+               "text": "Thank you for contacting us. We will get back to you within 24 hours."
+            },
+            "error": {
+               "title": "Oops... Something went wrong",
+               "text": "Failed to send your message. Please try again later."
+            }
+         }
+      }
+   },
+   "hero": {
+      "badge": "Natural • Luxurious • Transformative",
+      "title1": "Radiant Beauty,",
+      "title2": "Naturally Yours",
+      "description": "Discover the power of nature with Dr. Deema Alzoubi's collection of premium, handcrafted beauty essentials. Each product is formulated with the finest natural ingredients to reveal your skin's true luminosity.",
+      "buttons": {
+         "shop": "Shop Collection",
+         "learnMore": "Learn More"
+      },
+      "stats": {
+         "natural": "Natural",
+         "customers": "Happy Customers"
+      },
+      "imageAlt": "Dr. Deema Natural Beauty"
+   },
+   "ourStory": {
+      "badge": "Our Story",
+      "title1": "Crafted with Nature,",
+      "title2": "Perfected by Science",
+      "paragraph1": "Dr. Deema Alzoubi combines years of expertise in natural medicine with cutting-edge skincare science to create products that truly transform. Each formula is carefully crafted using the finest botanical ingredients, ethically sourced and sustainably produced.",
+      "paragraph2": "Our commitment goes beyond beauty – we believe in transparency, sustainability, and the power of nature to reveal your most radiant self. Every product is free from harmful chemicals, cruelty-free, and made with love in small batches to ensure the highest quality.",
+      "imageAlt": "Natural skincare ingredients",
+      "features": {
+         "natural": {
+            "title": "100% Natural",
+            "desc": "Pure Ingredients"
+         },
+         "crueltyFree": {
+            "title": "Cruelty Free",
+            "desc": "Never tested"
+         },
+         "certified": {
+            "title": "Certified",
+            "desc": "Quality assured"
+         }
+      }
+   },
+   "reviewModal": {
+      "title": "Rate Your Experience",
+      "question": "How was your experience with us?",
+      "tapToRate": "Tap to rate",
+      "stars_one": "{{count}} Star",
+      "stars_other": "{{count}} Stars",
+      "placeholder": "Tell us more about your experience (optional)",
+      "submitButton": "Submit Review",
+      "submitting": "Submitting..."
+   },
+   "shopByCategory": {
+      "title": "Shop by Category",
+      "description": "Discover our curated collection of natural beauty essentials, crafted with love and the finest ingredients.",
+      "noCategories": "No categories available yet.",
+      "explore": "Explore Collection"
+   },
+   "socialCard": {
+      "title": "Connect With Us",
+      "description": "Follow us on social media for beauty tips, new products, and exclusive offers.",
+      "platforms": {
+         "IG": "Instagram",
+         "FB": "Facebook",
+         "TW": "Twitter"
+      }
+   },
+   "testimonials": {
+      "badge": "Customer Reviews",
+      "title": "What Our Customers Say",
+      "subtitle": "Real experiences from real people who love our natural skincare.",
+      "rateButton": "Rate Us Now",
+      "success": {
+         "title": "Thank You!",
+         "message": "Your review has been submitted<br>and will appear after approval.",
+         "button": "Great!"
+      },
+      "error": {
+         "title": "Oops...",
+         "message": "Something went wrong! Please try again later."
+      }
+   },
+   "transform": {
+      "title": "Ready to Transform Your Beauty Routine?",
+      "subtitle": "Experience the difference natural luxury makes. Shop our collection and discover your most radiant self.",
+      "button": "Explore All Products"
+   },
+   "Product By Category" : "Product By Category"
+}

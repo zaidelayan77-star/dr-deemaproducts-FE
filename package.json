@@ -1,0 +1,81 @@
+{
+  "name": "natural-product",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.0",
+    "@headlessui/react": "^2.2.9",
+    "@heroicons/react": "^2.2.0",
+    "@mui/material": "^7.1.1",
+    "@mui/x-charts": "^8.5.2",
+    "@react-google-maps/api": "^2.20.7",
+    "@react-pdf-viewer/core": "^3.12.0",
+    "@react-pdf-viewer/default-layout": "^3.12.0",
+    "@react-pdf/renderer": "^3.1.11",
+    "axios": "^1.8.4",
+    "chart.js": "^4.5.0",
+    "cra-template": "1.2.0",
+    "framer-motion": "^12.23.12",
+    "howler": "^2.2.4",
+    "i18next": "^23.3.0",
+    "lucide-react": "^0.548.0",
+    "moment": "^2.30.1",
+    "pdfjs-dist": "^3.11.174",
+    "pusher-js": "^8.4.0",
+    "react": "^18.0.0",
+    "react-big-calendar": "^1.19.4",
+    "react-calendar": "^6.0.0",
+    "react-chartjs-2": "^5.3.0",
+    "react-confetti-explosion": "^3.0.3",
+    "react-countup": "^6.5.3",
+    "react-dnd": "^16.0.1",
+    "react-dnd-html5-backend": "^16.0.1",
+    "react-dom": "^18.0.0",
+    "react-hook-form": "^7.62.0",
+    "react-i18next": "^11.11.4",
+    "react-joyride": "^2.9.3",
+    "react-markdown": "^10.1.0",
+    "react-pageflip": "^2.0.3",
+    "react-pdf": "^9.2.1",
+    "react-router-dom": "^7.0.2",
+    "react-scripts": "^5.0.1",
+    "react-select": "^5.10.1",
+    "react-slick": "^0.30.3",
+    "react-toastify": "^11.0.5",
+    "react-tooltip": "^5.28.0",
+    "slick-carousel": "^1.8.1",
+    "sweetalert2": "^11.22.5",
+    "sweetalert2-react-content": "^5.1.0",
+    "typed.js": "^2.1.0",
+    "typescript": "^4.9.5",
+    "typewriter-effect": "^2.22.0"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.16"
+  }
+}
